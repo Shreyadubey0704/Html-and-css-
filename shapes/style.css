@@ -1,0 +1,33 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: bisque;
+    /*display: flex;*/ /*jb main me display flex use hoga tb yhanhi denge or main flex use krne se line ap koi bhi box likh skte h*/
+
+}
+div{
+    height: 200px;
+    width: 200px;
+}
+main{
+    display: flex;
+}
+#box1{
+    
+    background-color: aqua;
+}
+
+#box2{
+    
+    background-color: rgb(255, 0, 195);
+}
+#box3{
+    
+    background-color: rgb(87, 93, 111);
+}
